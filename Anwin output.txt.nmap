@@ -1,0 +1,51 @@
+# Nmap 7.95 scan initiated Thu Nov 13 03:13:46 2025 as: /usr/lib/nmap/nmap -sS -oA output.txt IP_address
+Nmap scan report for IP
+Host is up (0.0052s latency).
+Not shown: 995 closed tcp ports (reset)
+PORT    STATE    SERVICE
+21/tcp  open     ftp
+22/tcp  filtered ssh
+53/tcp  open     domain
+80/tcp  open     http
+443/tcp open     https
+MAC Address: (GX India Pvt)
+
+Nmap scan report for narzo-50A.bbrouter (IP)
+Host is up (0.16s latency).
+All 1000 scanned ports on narzo-50A.bbrouter (IP) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: (Unknown)
+
+Nmap scan report for M2101K6P.bbrouter (IP)
+Host is up (0.0065s latency).
+All 1000 scanned ports on M2101K6P.bbrouter (IP) are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+MAC Address: (Unknown)
+
+Nmap scan report for IP
+Host is up (0.051s latency).
+Not shown: 999 closed tcp ports (reset)
+PORT   STATE SERVICE
+80/tcp open  http
+MAC Address: (Espressif)
+
+Nmap scan report for anwinslap.bbrouter (IP)
+Host is up (0.00057s latency).
+Not shown: 992 closed tcp ports (reset)
+PORT     STATE SERVICE
+135/tcp  open  msrpc
+139/tcp  open  netbios-ssn
+445/tcp  open  microsoft-ds
+5357/tcp open  wsdapi
+5432/tcp open  postgresql
+8000/tcp open  http-alt
+8089/tcp open  unknown
+8090/tcp open  opsmessaging
+MAC Address: (Liteon Technology)
+
+Nmap scan report for IP
+Host is up (0.000017s latency).
+All 1000 scanned ports on IP are in ignored states.
+Not shown: 1000 closed tcp ports (reset)
+
+# Nmap done at Thu Nov 13 03:15:10 2025 -- 256 IP addresses (6 hosts up) scanned in 84.55 seconds
